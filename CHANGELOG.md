@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.11](https://github.com/sentenz/template-terraform/compare/1.0.10...1.0.11) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update terraform non-major ([#108](https://github.com/sentenz/template-terraform/issues/108)) ([ab632ae](https://github.com/sentenz/template-terraform/commit/ab632aeee832e37fe1820c20c4183ed54772da43))
+
 ## [1.0.10](https://github.com/sentenz/template-terraform/compare/1.0.9...1.0.10) (2026-11-01)
 
 ### Bug Fixes
